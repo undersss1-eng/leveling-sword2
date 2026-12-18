@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "levelingsword:item/leveling_sword"
+  }
+}

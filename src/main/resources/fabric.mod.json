@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "levelingsword",
+  "version": "${version}",
+  "name": "Leveling Sword",
+  "description": "A sword that gains Sharpness as its wielder takes damage.",
+  "authors": ["You"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.levelingsword.LevelingSwordMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
